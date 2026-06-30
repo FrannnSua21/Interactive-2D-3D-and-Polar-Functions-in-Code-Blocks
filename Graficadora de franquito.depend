@@ -1,0 +1,40 @@
+# depslib dependency file v1.0
+1776356758 source:c:\code blocks\graficadora de franquito\main.cpp
+	<windows.h>
+	<commctrl.h>
+	<stdio.h>
+	<math.h>
+	<time.h>
+	<algorithm>
+	<iostream>
+	<windowsx.h>
+	<float.h>
+	"resource.h"
+	"DoubleBuffer.h"
+	"Grafico2D.h"
+	"Grafico3D.h"
+
+1775489921 c:\code blocks\graficadora de franquito\resource.h
+
+1775573342 source:c:\code blocks\graficadora de franquito\resource.rc
+	<windows.h>
+	<commctrl.h>
+	<richedit.h>
+	"resource.h"
+
+1775573366 c:\code blocks\graficadora de franquito\doublebuffer.h
+
+1775620833 c:\code blocks\graficadora de franquito\grafico2d.h
+	"Grafico.h"
+	"resource.h"
+
+1775489921 c:\code blocks\graficadora de franquito\grafico.h
+	"Modo.h"
+
+1775282289 c:\code blocks\graficadora de franquito\modo.h
+
+1776360564 c:\code blocks\graficadora de franquito\grafico3d.h
+	"Grafico.h"
+	"resource.h"
+	<algorithm>
+
